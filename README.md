@@ -13,6 +13,7 @@
 
 📄 You can read my dissertation on effective programming education [here](https://repositorio.ufsc.br/handle/123456789/185430).
 
+<!-- 
 **Languages and Tools:**
 
 <div align="center">  
@@ -36,4 +37,5 @@
 <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="25" />  
 <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="25" />
 
-</div>
+</div> 
+-->
